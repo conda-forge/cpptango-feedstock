@@ -31,9 +31,9 @@ outputs:
         - ${{ compiler('cxx') }}
         - if: build_platform != target_platform
           then:
-            - omniorb >=4.3.0,<4.4.0a0
+            - omniorb >=4.3.5,<4.4.0a0
       host:
-        - omniorb >=4.3.0,<4.4.0a0
+        - omniorb >=4.3.5,<4.4.0a0
         # Keep this explicit even though omniorb depends on it so the
         # runtime dependency is preserved on macOS through run_exports.
         - omniorb-libs
