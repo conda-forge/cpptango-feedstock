@@ -26,7 +26,7 @@ outputs:
         - ninja
         - if: unix
           then:
-            - pkg-config
+            - pkgconf
         - ${{ stdlib('c') }}
         - ${{ compiler('cxx') }}
         - if: build_platform != target_platform
