@@ -2,20 +2,19 @@ schema_version: 1
 
 context:
   name: cppTango
-  version: "10.3.4"
+  version: "10.3.5"
   soversion: "10.3"
-  archive_version: "10.3.4.1"
 
 recipe:
   name: cpptango-split
   version: ${{ version }}
 
 source:
-  url: https://gitlab.com/tango-controls/${{ name }}/-/releases/${{ archive_version }}/downloads/${{ name }}-with-submodules-${{ archive_version }}.tar.gz
-  sha256: cb8ad7fc83061a4efa4ea1caeb4803f3acd641044e85295b850404708806b1d3
+  url: https://gitlab.com/tango-controls/${{ name }}/-/releases/${{ version }}/downloads/${{ name }}-with-submodules-${{ version }}.tar.gz
+  sha256: 0a95d2d6c9bc23cb6f250326c9f99f18d841e3fe784379a5c9e719b4adb725ae
 
 build:
-  number: 1
+  number: 0
 
 outputs:
   - staging:
